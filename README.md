@@ -1,4 +1,4 @@
-Hello, I'm Dahunsi 👋
+Hello, I'm Daniel 👋
 
 I'm a Product Designer expanding into Software Engineering, with an interest in building digital products from the user experience through to the systems that power them.
 
