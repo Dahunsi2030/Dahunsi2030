@@ -1,16 +1,65 @@
-# Hello there ✋; welcome to my Profile ✌️  👋🏾
+Hello, I'm Dahunsi 👋
 
-I'm a Product Designer with a background knowledge about Software. I'm passionate about sharing knowledge, documentation, learning, designing, and turning imagination to reality in motion design. I build useful [open-source projects](https://github.com/Dahunsi2030)...
+I'm a Product Designer expanding into Software Engineering, with an interest in building digital products from the user experience through to the systems that power them.
 
-**Here's a quick summary about me**:
+My background is in product design, where I work on user experiences, SaaS products, interfaces, and design systems. Alongside that, I'm developing my software engineering skills through practical backend development, database design, and infrastructure projects.
 
-- 😊 Pronouns: He/him
-- 💡 Fun fact: I'm currently exploring the world of Backend Engineering using Node (Rest API), Python (Fast API) and PostgresSQL. Had a background knowledge on MySQL so i decided to take on PostgreSQL
-- 🌱 I’m currently a backend Engineer (Entry level) and Product Designer (Mid-Level)
-- 😊 I’m looking for help with open source projects, hackathons, internships, and entry-level opportunities.
-- 💼 Job interests:  Product Designer (Mid - Senior Level), Backend Engineer (Beginner) for Contract and Full-Time.
-- 📫 You can contact me by emailing 😎 afexzyafesegun26@gmail.com.
+What I'm currently working on
 
----
+- Product Design: Designing digital products, complex workflows, and scalable design systems.
+- Backend Engineering: Building REST APIs and backend applications using Node.js, Express.js, and TypeScript.
+- Database Engineering: Working with PostgreSQL, database architecture, schema design, and data modelling.
+- Cloud & Infrastructure: Exploring AWS, Terraform, and infrastructure automation.
 
+Technologies & Tools
 
+Backend Development
+
+- Node.js
+- Express.js
+- TypeScript
+- REST APIs
+- Python
+- FastAPI
+
+Databases
+
+- PostgreSQL
+- MySQL
+- Prisma
+
+Cloud & Development Tools
+
+- AWS
+- Terraform
+- Git & GitHub
+- VS Code
+- DataGrip
+
+Product Design
+
+- Figma
+- Design Systems
+- UI/UX Design
+- Prototyping
+- Product Thinking
+
+Currently Exploring
+
+- Backend architecture and API development
+- Database design and optimisation
+- Authentication and access control
+- Cloud infrastructure and deployment
+- Software architecture and system design
+
+Collaboration & Opportunities
+
+I'm open to collaborating on meaningful software projects, contributing to open-source initiatives, participating in hackathons, and exploring opportunities across product design and backend engineering.
+
+Let's Connect
+
+- GitHub: "@Dahunsi2030" (https://github.com/Dahunsi2030)
+- LinkedIn: "Afe Daniel" (https://www.linkedin.com/in/afedaniel/)
+- Email: Your preferred professional email
+
+Building, learning, designing, and understanding how technology works beyond the interface.
