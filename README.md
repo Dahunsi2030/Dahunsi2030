@@ -60,6 +60,6 @@ Let's Connect
 
 - GitHub: "@Dahunsi2030" (https://github.com/Dahunsi2030)
 - LinkedIn: "Afe Daniel" (https://www.linkedin.com/in/afedaniel/)
-- Email: Your preferred professional email
+- Email: mailto: afexzyafesegun26@gmail.com
 
 Building, learning, designing, and understanding how technology works beyond the interface.
